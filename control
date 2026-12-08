@@ -1,0 +1,9 @@
+Package: ru.cpunited.cpvideoautoplay
+Name: CP Video Autoplay
+Version: 0.1
+Architecture: iphoneos-arm
+Description: Autoplay videos in the Club Penguin companion app
+Depends: mobilesubstrate
+Maintainer: you
+Author: you
+Section: Tweaks
